@@ -1,0 +1,12 @@
+{
+  "name": "Voice-Powered AI Agent",
+  "description": "A sophisticated AI agent capable of voice interaction, web search, document QA, and memory using Gemini, LangGraph, and Whisper.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "voice_interaction",
+    "web_search",
+    "document_qa"
+  ]
+}

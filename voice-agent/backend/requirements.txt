@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+google-generativeai
+google-cloud-texttospeech
+openai-whisper
+langchain
+langgraph
+langchain-google-genai
+langchain-community
+faiss-cpu
+pypdf
+tavily-python
+google-api-python-client
+google-auth-oauthlib
+python-dotenv
